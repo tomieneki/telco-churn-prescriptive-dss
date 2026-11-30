@@ -1,0 +1,20 @@
+feature,group,confidence,constraint
+gender,non_actionable,high,immutable; fairness check only
+SeniorCitizen,non_actionable,high,immutable; fairness check only
+Partner,non_actionable,high,immutable
+Dependents,non_actionable,high,immutable
+tenure,non_actionable,medium,history; fixed in counterfactuals
+PhoneService,actionable,medium,"if No then MultipleLines = No phone service (R1)"
+MultipleLines,actionable,high,"only changeable when PhoneService = Yes (R1)"
+InternetService,actionable,medium,"do not propose No; if No then add-ons = No internet service (R2)"
+OnlineSecurity,actionable,high,"only changeable when InternetService != No (R2)"
+OnlineBackup,actionable,high,"only changeable when InternetService != No (R2)"
+DeviceProtection,actionable,high,"only changeable when InternetService != No (R2)"
+TechSupport,actionable,high,"only changeable when InternetService != No (R2)"
+StreamingTV,actionable,high,"only changeable when InternetService != No (R2)"
+StreamingMovies,actionable,high,"only changeable when InternetService != No (R2)"
+Contract,actionable,high,"only toward longer term: Month-to-month -> One year -> Two year (R3)"
+PaperlessBilling,actionable,medium,interpret with care (may be correlation only)
+PaymentMethod,actionable,high,"4 values; prefer automatic payment"
+MonthlyCharges,actionable,low,"conditional: only decrease within allowed discount; consistent with services (R4)"
+TotalCharges,non_actionable,high,"derived ~ tenure x MonthlyCharges; fixed or recomputed (R5)"
