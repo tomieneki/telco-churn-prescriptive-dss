@@ -76,17 +76,7 @@ Mức chắc chắn: **Cao** = ít tranh cãi; **Trung bình** / **Thấp** = n�
 
 *Em kiểm tra R1, R2, R5 bằng dữ liệu thật khi làm bước khám phá dữ liệu (ví dụ đếm số dòng vi phạm).*
 
-## 6. Nhật ký quyết định thiết kế (Design Decision Log)
-
-| Biến | Phương án A | Phương án B | Quyết định hiện tại | Lý do | Người xác nhận |
-|---|---|---|---|---|---|
-| `tenure` | Non-actionable | Actionable (mục tiêu giữ chân) | A | Là lịch sử, không phải hành động; "tăng tenure" chỉ là hệ quả của việc giữ chân | (chờ người hướng dẫn) |
-| `MonthlyCharges` | Actionable có điều kiện | Non-actionable (hệ quả của dịch vụ) | A | Giá là đòn bẩy thực tế (giảm giá), nhưng cần ràng buộc | (chờ người hướng dẫn) |
-| `InternetService` | Actionable | Non-actionable (dịch vụ lõi) | A | Doanh nghiệp có thể đề xuất đổi gói, nhưng chi phí lớn | (chờ người hướng dẫn) |
-| `PhoneService` | Actionable | Non-actionable (dịch vụ lõi) | A | Tương tự InternetService | (chờ người hướng dẫn) |
-| `PaperlessBilling` | Actionable | Non-actionable (ít ý nghĩa nhân quả) | A | Đổi được dễ dàng, nhưng cần diễn giải thận trọng | (chờ người hướng dẫn) |
-
-## 7. Kiểm tra độ nhạy (Sensitivity check)
+## 6. Kiểm tra độ nhạy (Sensitivity check)
 
 Mục đích: chứng minh kết luận RQ3 không phụ thuộc quá nhiều vào một quyết định chủ quan.
 
